@@ -5,7 +5,7 @@
 **Official PyTorch Implementation**  
 **MICCAI 2026 Submission (Under Review)**
 
-<img src="figures/network.png" width="95%"/>
+<img src="Graphical Abstract.png" width="95%"/>
 
 **A novel hybrid CNN-Transformer architecture with SAFA module and adaptive preprocessing for ultra-small lung nodule (<3mm) segmentation**
 
