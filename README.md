@@ -2,8 +2,7 @@
 
 # Progressive Multi-Scale Context-aware Hybrid Framework for 3D Lung Nodule Segmentation
 
-**Official PyTorch Implementation**  
-**MICCAI 2026 Submission (Under Review)**
+**Official Implementation**  
 
 <img src="Graphical Abstract.png" width="95%"/>
 
