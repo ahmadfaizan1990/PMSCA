@@ -17,19 +17,10 @@
 
 ---
 
-## 📰 News
-
-- **[2026]** The paper is published in **Biomedical Signal Processing and Control** (Elsevier). [Read the paper](https://www.sciencedirect.com/science/article/abs/pii/S1746809426024523)
-- **[2025]** Code released: model architecture and preprocessing pipeline.
-
----
-
 ## 📄 Paper
 
-> **Progressive Multi-Scale Context-aware Hybrid Framework for 3D Lung Nodule Segmentation**
-> Faizan Ahmad, *et al.* <!-- TODO: full author list -->
-> *Biomedical Signal Processing and Control*, 2026.
-> [[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S1746809426024523) · [[Code]](https://github.com/ahmadfaizan1990/PMSCA) · DOI: [10.1016/j.bspc.2026.XXXXXX](https://doi.org/10.1016/j.bspc.2026.XXXXXX) <!-- TODO: DOI -->
+- **[2026]** The paper is published in **Biomedical Signal Processing and Control** (Elsevier). [Read the paper](https://www.sciencedirect.com/science/article/abs/pii/S1746809426024523)
+- **[2025]** Code released: model architecture and preprocessing pipeline.>
 
 ---
 
@@ -49,20 +40,6 @@ Small pulmonary nodules (3–6 mm) are hard to segment in CT. They take up only 
 | **Transformer bottleneck** | Multi-head self-attention layers on the fused features. They capture long-range anatomical context that convolutions alone miss. |
 | **Progressive decoder** | Upsampling path with skip connections that restores spatial detail step by step. |
 | **Deep supervision** | Auxiliary segmentation heads at the intermediate decoder stages. They give extra gradient signal, which helps training for very small targets. |
-
-### Preprocessing pipeline
-
-| Step | Operation | Setting |
-|---|---|---|
-| 1 | Isotropic resampling (B-spline for CT, nearest-neighbour for masks) | 0.5 × 0.5 × 0.5 mm |
-| 2 | HU windowing | [−1000, 400] HU |
-| 3 | 3D CLAHE (adaptive contrast enhancement) | kernel 8×8×8, clip limit 2.0 |
-| 4 | Edge-preserving bilateral filtering | σ<sub>s</sub> = 1.0 mm, σ<sub>r</sub> = 50 HU |
-| 5 | Light Gaussian smoothing | σ = 0.5 mm |
-| 6 | Robust z-score normalisation | 5th–95th percentile statistics |
-| 7 | Augmentation (training only) | random 3D rotation ±15°, intensity shift ΔI ~ N(0, 0.25²) |
-
----
 
 ## 📁 Repository Structure
 
@@ -179,35 +156,19 @@ During training, the model returns the main prediction and a list of auxiliary d
 
 ---
 
-## 📊 Results
-
-Quantitative results on **LIDC-IDRI** and **LNDb**, the comparisons with state-of-the-art methods and the ablation studies are reported in the [paper](https://www.sciencedirect.com/science/article/abs/pii/S1746809426024523).
-
-<!--
-TODO: add the main results table from the paper, e.g.
-
-| Dataset   | Dice (%) | IoU (%) | Sensitivity (%) | HD95 (mm) |
-|-----------|---------:|--------:|----------------:|----------:|
-| LIDC-IDRI |          |         |                 |           |
-| LNDb      |          |         |                 |           |
--->
-
----
-
 ## 📝 Citation
 
 If you find this work or code useful, please cite our paper:
 
 ```bibtex
-@article{ahmad2026pmsca,
-  title   = {Progressive Multi-Scale Context-aware Hybrid Framework for 3D Lung Nodule Segmentation},
-  author  = {Ahmad, Faizan and others},
-  journal = {Biomedical Signal Processing and Control},
-  volume  = {XXX},
-  pages   = {XXXXXX},
-  year    = {2026},
-  publisher = {Elsevier},
-  doi     = {10.1016/j.bspc.2026.XXXXXX}
+@article{ahmad2027progressive,
+  title={Progressive multi-scale context-aware hybrid framework for 3D segmentation of small lung nodules},
+  author={Ahmad, Faizan and Liang, Haomin and Liang, Zhiqing and Li, Jing and Haq, Inayatul and Kang, Yan and Huang, Bingding},
+  journal={Biomedical Signal Processing and Control},
+  volume={132},
+  pages={111894},
+  year={2027},
+  publisher={Elsevier}
 }
 ```
 
@@ -229,12 +190,5 @@ The LIDC-IDRI and LNDb datasets are subject to their own licences and data-use a
 
 ---
 
-## 📬 Contact
-
-For questions or issues, please [open an issue](https://github.com/ahmadfaizan1990/PMSCA/issues) or contact **Faizan Ahmad** <!-- TODO: email -->.
-
-<div align="center">
-
-⭐ If this repository helps your research, please consider giving it a star!
 
 </div>
